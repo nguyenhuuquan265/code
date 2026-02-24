@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Danh sách người dùng</h1>
+
+    <button id="openModalBtn">Thêm User</button>
+
+<table>
+    <thead>
+        <tr>
+            <th>Username</th>
+            <th>Full Name</th>
+            <th>Age</th>
+            <th>Phone Number</th>
+            <th>Address</th>
+        </tr>
+    </thead>
+    <tbody id="userTable">
+            <tr>
+                <td>nguyenvana</td>
+                <td>Nguyễn Văn A</td>
+                <td>28</td>
+                <td>0987654321</td>
+                <td>12 Lê Lợi, Quận 1, TP.HCM</td>
+            </tr>
+            <tr>
+                <td>tranthib</td>
+                <td>Trần Thị B</td>
+                <td>24</td>
+                <td>0912345678</td>
+                <td>45 Hai Bà Trưng, Hà Nội</td>
+            </tr>
+            <tr>
+                <td>leminhc</td>
+                <td>Lê Minh C</td>
+                <td>31</td>
+                <td>0934567890</td>
+                <td>78 Trần Phú, Đà Nẵng</td>
+            </tr>
+            <tr>
+                <td>phamthid</td>
+                <td>Phạm Thị D</td>
+                <td>27</td>
+                <td>0978123456</td>
+                <td>22 Nguyễn Huệ, Huế</td>
+            </tr>
+            <tr>
+                <td>hoangvane</td>
+                <td>Hồng Văn E</td>
+                <td>29</td>
+                <td>0987654321</td>
+                <td>12 Lê Lợi, Quận 1, TP.HCM</td>
+            </tr>
+            <tr>
+                <td>buithif</td>
+                <td>Bùi Thị F</td>
+                <td>22</td>
+                <td>0945678123</td>
+                <td>9 Lý Thường Kiệt, Hải Phòng</td>
+            </tr>
+            <tr>
+                <td>dangminhg</td>
+                <td>Đặng Minh G</td>
+                <td>29</td>
+                <td>0961234789</td>
+                <td>33 Phan Chu Trinh, Cần Thơ</td>
+            </tr>
+            <tr>
+                <td>ngothih</td>
+                <td>Ngô Thị H</td>
+                <td>26</td>
+                <td>0923456781</td>
+                <td>101 Nguyễn Trãi, Hà Nội</td>
+            </tr>
+            <tr>
+                <td>vuminhi</td>
+                <td>Vũ Minh I</td>
+                <td>30</td>
+                <td>0956781234</td>
+                <td>67 Điện Biên Phủ, Đà Lạt</td>
+            </tr>
+            <tr>
+                <td>truongthik</td>
+                <td>Trương Thị K</td>
+                <td>33</td>
+                <td>0911122233</td>
+                <td>88 Hùng Vương, Bình Dương</td>
+            </tr>
+    </tbody>
+</table>
+<div class="modal" id="userModal">
+    <div class="modal-content">
+        <h3>Thêm User</h3>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="text" id="fullname" placeholder="Full Name">
+        <input type="number" id="age" placeholder="Age">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <input type="text" id="address" placeholder="Address">
+
+        <div class="modal-buttons">
+            <button id="saveUserBtn">Lưu</button>
+            <button id="closeModalBtn">Hủy</button>
+        </div>
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
